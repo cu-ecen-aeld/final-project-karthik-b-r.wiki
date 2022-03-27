@@ -6,7 +6,9 @@ Click [here](https://github.com/cu-ecen-aeld/final-project-AnanthD21/wiki/Projec
 
 ## Team project members:
 
-TBD: list members.  List high level role in the project for each member
+* Ananth Deshpande 
+* Abhishek Suryawanshi 
+* Karthik Baggaon Rajendra 
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+Click [here](https://github.com/cu-ecen-aeld/final-project-AnanthD21/wiki/Final-Project-Schedule-Page) for Project Schedule Page
