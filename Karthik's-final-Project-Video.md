@@ -3,7 +3,7 @@
 * This page provides an overview of work done by Karthik Baggaon Rajendra in AESD Final Project - "**Indoor Ambience Parameters Sensing**"
 
 # Video Link:
-* Click [here]() for demo video
+* Click [here](https://drive.google.com/file/d/1vmHe0LhSkAlvNJnSYDLoIvn83kD6BCn8/view?usp=sharing) for demo video
 # Video Outline:
 
 * Overview of the Project.
@@ -11,7 +11,7 @@
 * Detection of the interfaced sensors on the I2C bus and output of temperature sensor.
 * Working of LCD Code.
 * End to End Project Demonstration.
-* Displaying of Sensor Values received from client and updating it on LCD on Server side.
+
 
 # Challenges:
 
